@@ -496,4 +496,16 @@ entries:
     urls:
     - https://github.com/dscc-admin-ch/helm-charts/releases/download/statbot-0.0.2/statbot-0.0.2.tgz
     version: 0.0.2
-generated: "2026-06-03T12:03:41.023519178Z"
+  statbot-db:
+  - apiVersion: v2
+    appVersion: 0.0.1
+    created: "2026-09-22T13:00:28.591995586Z"
+    description: A Helm chart to deploy a CloudNativePG cluster and run a database
+      migration job.
+    digest: 015a9d85299855f64c848c654b346a11112be2063557f1b708b16ac19eeeb222
+    name: statbot-db
+    type: application
+    urls:
+    - https://github.com/dscc-admin-ch/helm-charts/releases/download/statbot-db-0.0.1/statbot-db-0.0.1.tgz
+    version: 0.0.1
+generated: "2026-09-22T13:00:28.592059394Z"
