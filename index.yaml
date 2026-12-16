@@ -404,6 +404,27 @@ entries:
     version: 0.0.1
   statbot:
   - apiVersion: v2
+    appVersion: 0.0.9
+    created: "2026-12-16T08:05:24.9098512Z"
+    dependencies:
+    - alias: vllm
+      condition: vllm.enabled
+      name: llm-serving
+      repository: https://dscc-admin-ch.github.io/helm-charts
+      version: 0.1.3
+    - alias: db-deploy
+      condition: db-deploy.enabled
+      name: statbot-db
+      repository: https://dscc-admin-ch.github.io/helm-charts
+      version: 0.0.2
+    description: A Helm chart for deploying the Statbot API and UI
+    digest: d14944db59d4babbc84dd14d406e706f3e03396b10b7b6f99f3ea5cf92d524ed
+    name: statbot
+    type: application
+    urls:
+    - https://github.com/dscc-admin-ch/helm-charts/releases/download/statbot-0.0.9/statbot-0.0.9.tgz
+    version: 0.0.9
+  - apiVersion: v2
     appVersion: 0.0.8
     created: "2025-08-27T07:29:07.579404283Z"
     dependencies:
@@ -519,4 +540,4 @@ entries:
     urls:
     - https://github.com/dscc-admin-ch/helm-charts/releases/download/statbot-db-0.0.1/statbot-db-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-16T08:03:03.998370783Z"
+generated: "2026-12-16T08:05:24.909927185Z"
